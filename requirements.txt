@@ -1,0 +1,8 @@
+flask
+groq
+python-dotenv
+pdfplumber
+pymupdf
+openpyxl
+werkzeug
+Pillow
